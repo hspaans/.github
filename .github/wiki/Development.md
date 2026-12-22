@@ -33,3 +33,12 @@ gh release create "v2" \
    --title "Release v2" \
    --generate-notes
 ```
+
+Creating a tag and release with GitHub CLI and also post it in **Discussions**
+
+```shell
+gh release create "v2" \
+   --title "Release v2" \
+   --generate-notes \
+   --discussion-category "Announcements"
+```
