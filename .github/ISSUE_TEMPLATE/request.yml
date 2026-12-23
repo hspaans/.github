@@ -1,0 +1,27 @@
+---
+name: Request
+description: Request an investigation or action
+title: "[Request]: "
+type: Request
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: Request
+      description: Describe the investigation or action you are requesting.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Explain why this investigation or action is needed.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add relevant links, references, or other context.
+    validations:
+      required: false
